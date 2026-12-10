@@ -1,0 +1,32 @@
+{
+  "background_color": "#7dd3fc",
+  "description": "コトダマンカード対戦用の2人タイマー（30秒）",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "lang": "ja",
+  "name": "コトダマンカード専用タイマー",
+  "orientation": "landscape",
+  "scope": "./",
+  "short_name": "コトダマンタイマー",
+  "start_url": "./index.html",
+  "theme_color": "#38bdf8"
+}
